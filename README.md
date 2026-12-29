@@ -1,10 +1,16 @@
 # atlas-048-ti-revive
 
-Native Access Virus TI total-integration plugin & driver
+**Unison bridge** · Spread a stack of detuned unison voices.
+
+![Atlas 048 Unison bridge CLAP editor with Unison, Detune, Cutoff and Resonance controls](docs/screenshot.png)
+
+[More in Bass and leads](https://github.com/offlineartisan/gedk-atlas#bass-and-leads) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [derpsn/ti-revive](https://github.com/derpsn/ti-revive) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Native Access Virus TI total-integration plugin & driver
 
 ## Download (Linux & macOS CLAP)
 
