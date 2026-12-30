@@ -1,6 +1,6 @@
 [package]
 name = "atlas-048-ti-revive"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Native Access Virus TI total-integration plugin & driver"
